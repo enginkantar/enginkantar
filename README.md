@@ -1,51 +1,40 @@
-# 👋 Hi, I'm Engin Kantar
+# Engin Kantar
 
-**Solutions Architect | Banking, Payments & Integration Systems**
+**Solution & Integration Architect — banking-grade systems, now AI-governed automation**
 
-📍 Çorum, Türkiye  •  🇬🇧 Open to UK roles (Skilled Worker visa sponsorship required)
-
----
-
-## About Me
-
-Solutions Architect and hands-on engineer with **15+ years** across enterprise banking, e-commerce, and integration systems.
-
-- 🏦 **6 years at Türkiye Vakıflar Bankası** (15M+ customers) — designed payment platform components including a metadata-driven payment orchestration layer, the bank's promissory notes (senet) processing system, and ATM/Internet Banking/loan payment flows. Later in Credit Monitoring & Intelligence division: 30/60/90 DPD delinquency tracking, credit bureau integration, and Early Warning Indicator (EWI) reporting.
-- 🌍 **Consultant at HSBC Bank Turkey** (via Software AG) — Natural/Adabas integration for credit and foreign trade systems.
-- 💳 **Payment gateway specialist** — Iyzico (PayU/Naspers), Halkbank HalkÖde Virtual POS API, 3D Secure flows.
-- 🤖 **AI / automation builder** — n8n + self-hosted LLMs (Ollama/Qwen2.5), Roboflow custom YOLO model training, multi-channel webhook orchestration.
+📍 Seattle, WA · 🔗 [linkedin.com/in/enginkantar](https://www.linkedin.com/in/enginkantar) · ✉️ enginkantar@gmail.com
 
 ---
 
-## Tech Stack
+## About
 
-**Backend:** Java (Spring Boot, JPA, Hibernate), Golang, Node.js, Natural/Adabas
-**Frontend & Mobile:** React, Vite, TailwindCSS, Bootstrap 5, Flutter / Dart
-**Data:** PostgreSQL, MongoDB, Redis, Elasticsearch, Oracle, Firebase
-**Integration:** Apache Kafka, JMS/ActiveMQ, n8n, REST/JSON, gRPC, Webhooks
-**AI / ML:** Ollama, Qwen2.5, Roboflow (YOLO), Google Vision, AWS Rekognition
-**DevOps:** Docker, Jenkins, CI/CD, Cloudflare (Pages, Tunnel), Render, Linux
+20+ years building systems where mistakes cost real money: core banking payments, trade finance, e-commerce at scale — and now AI systems with hard guardrails.
 
----
+- 🏦 **Türkiye Vakıflar Bankası (6 yrs)** — payment platform components for 13M+ customers: ATM / Internet Banking / loan payment flows, metadata-driven payment orchestration, promissory-note processing; later credit monitoring — DPD tracking, credit bureau integration, early-warning reporting
+- 🌍 **HSBC Turkey** (via Software AG) — Natural/Adabas integration for credit & foreign trade systems
+- 🏪 **Founder, Batu Medikal (2014– )** — medical supplies company: 55K+ SKUs across 8 sales channels on a custom order-management stack
+- 🤖 **AI systems builder** — multi-agent orchestration with enforced policies: *the model proposes, the code disposes*
 
-## Featured Public Projects
+## Flagship: BizOS
 
-🛒 **[batumedikalsite](https://github.com/enginkantar/batumedikalsite)** — React/Vite SPA medical e-commerce platform. PostgreSQL backend, Schema.org structured data, full SEO stack, PageSpeed 97/100.
+**[bizos](https://github.com/enginkantar/bizos)** — open-source, self-hosted AI front desk for small businesses. The owner writes rules in plain Markdown; AI staff draft every reply citing those rules; a deterministic **Policy Gate**, compiled from the same files, enforces money caps and approvals in code. Nothing reaches a customer without the owner's sign-off.
 
-🔌 **[java-webhook-bot](https://github.com/enginkantar/java-webhook-bot)** — Multi-channel webhook handler (WhatsApp, Telegram, Email, SMS) built with Spring Boot. Redis idempotency, PostgreSQL persistence, java 20+ orchestration, n8n + Ollama LLM orchestration for intelligent message routing.
+Built live at the Claude Impact Lab hackathon (Seattle, Oct 2026) with a 5-person team — 50+ reviewed PRs, a CI that machine-checks the project's own promises ([claims.ini](https://github.com/enginkantar/bizos/blob/main/claims.ini)), and a live demo on GitHub Pages.
 
-📱 **[haciyatmazkablo](https://github.com/enginkantar/haciyatmazkablo)** — Single-product landing page with **Iyzico (PayU subsidiary) payment integration** in HTML5/Bootstrap 5. Live in production with Google Ads and Meta Pixel tracking.
+*Seattle Claude community: builder in October, judge at the Claude Community × Tavily Build Day in December.*
 
-🏦 **[www-hydrozidtr-com](https://github.com/enginkantar/www-hydrozidtr-com)** — E-commerce platform integrated with **Halkbank HalkÖde Virtual POS API** for 3D Secure card payments — direct integration with a Turkish state bank payment system.
+## Selected work
 
-> 📌 **A note on private work:** Many of my projects are proprietary client work and not publicly available — including the Batu Medikal customer order management system (Flutter + Golang), OCR pipelines with Roboflow custom-trained YOLO models, and various marketplace integrations (Trendyol, Hepsiburada, N11). For more on my full experience, see my LinkedIn profile.
+- 🛒 **[bitmedenaltr.com](https://bitmedenaltr.com)** — live AI-commerce pilot with 50K+ products; agent-ready storefront (MCP) piloting in-app AI shopping flows
+- 🔌 **[java-webhook-bot](https://github.com/enginkantar/java-webhook-bot)** — multi-channel webhook platform (WhatsApp Business, Telegram, Email, SMS): Spring Boot, Redis idempotency, n8n + local LLM routing
+- 🏥 **[batumedikalsite](https://github.com/enginkantar/batumedikalsite)** — React/Vite medical e-commerce SPA; Schema.org structured data, PageSpeed 97/100
+- 💳 **Payment integrations in production** — Iyzico (PayU), Halkbank Virtual POS with 3-D Secure: [www-hydrozidtr-com](https://github.com/enginkantar/www-hydrozidtr-com), [haciyatmazkablo](https://github.com/enginkantar/haciyatmazkablo)
 
----
+> Much of my work is proprietary production code — a Flutter + Go order-management system, OCR pipelines with custom-trained YOLO models, Trendyol/Hepsiburada/N11 marketplace integrations. Happy to walk through any of it in conversation.
 
-## 📫 Contact
+## Stack
 
-- **LinkedIn:** [linkedin.com/in/engin-kantar-278b5944](https://www.linkedin.com/in/engin-kantar-278b5944)
-- **Email:** enginkantar@gmail.com
-- **WhatsApp:** +90 535 391 3681
-
-*Currently exploring Solutions Architect, Banking Systems Architect, and Payments Platform Engineer roles in the UK.*
+**Backend** · Java/Spring Boot · Go · Rust · Node/TypeScript · Natural/Adabas
+**AI** · Claude API & MCP · n8n · Ollama · Roboflow/YOLO
+**Data** · PostgreSQL · SQLite · Redis · MongoDB · Oracle · Supabase
+**Infra** · Docker · Cloudflare (Workers/Pages/Tunnel) · Oracle Cloud · Jenkins CI
